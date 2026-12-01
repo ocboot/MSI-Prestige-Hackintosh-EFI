@@ -1,0 +1,29 @@
+{
+  "repo": "MSI-Prestige-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "MSI Prestige",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MSI Prestige (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "msi",
+    "prestige"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/MSI/Prestige/PS42 8RB MS-14B1",
+      "slug": "msi-prestige-ps42-8rb-ms-14b1-efi",
+      "title_en": "MSI Prestige PS42 8RB MS-14B1",
+      "folder": "MSI-Prestige-PS42-8RB-MS-14B1",
+      "version": "1.0.8"
+    }
+  ]
+}
