@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **MSI Prestige PS42 8RB MS-14B1** — [EFI Download](https://github.com/ocboot/MSI-Prestige-Hackintosh-EFI/releases/download/latest/MSI-Prestige-PS42-8RB-MS-14B1-EFI.7z) · [Details](https://ocboot.com/msi-prestige-ps42-8rb-ms-14b1-efi/)
+- **MSI Prestige PS42 8RB MS-14B1** — [EFI Download](https://github.com/ocboot/MSI-Prestige-Hackintosh-EFI/releases/download/latest/MSI-Prestige-PS42-8RB-MS-14B1-EFI.7z) · [Details](https://ocboot.com/msi-prestige-ps42-8rb-ms-14b1-hackintosh-efi/)
 
 ## Installation Guide
 
